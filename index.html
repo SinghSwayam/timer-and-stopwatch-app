@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch & Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header class="app-header">
+            <h1 class="app-logo">Stopwatch & Timer</h1>
+        </header>
+
+        <nav class="view-toggle">
+
+            <button id="timer-tab" class="toggle-btn active" data-view="timer">Timer</button>
+
+            <button id="stopwatch-tab" class="toggle-btn" data-view="stopwatch">Stopwatch</button>
+
+        </nav>
+
+        <section class="display-card">
+
+            <section id="timer-view" class="view active-view">
+
+                <div class="display-panel">
+
+                    <div class="timer-inputs">
+                        <input id="timer-input-hours" class="timer-input" type="text" min="0" max="99" placeholder="hrs" value="">
+                        <span>:</span>
+                        <input id="timer-input-minutes" class="timer-input" type="text" min="0" max="59" placeholder="mins" value="">
+                        <span>:</span>
+                        <input id="timer-input-seconds" class="timer-input" type="text" min="0" max="59" placeholder="secs" value="">
+
+                    </div>
+
+                    <div class="time-display timer-display">
+
+                        <span id="timer-hours">00</span>
+                        <span class="separator">:</span>
+
+                        <span id="timer-minutes">00</span>
+                        <span class="separator">:</span>
+
+                        <span id="timer-seconds">00</span>
+
+                    </div>
+
+                    <div class="control-buttons">
+
+                        <button id="timer-start-btn" class="control-btn start-btn">Start</button>
+
+                        <button id="timer-pause-btn" class="control-btn pause-btn">Pause</button>
+
+                        <button id="timer-reset-btn" class="control-btn reset-btn">Reset</button>
+
+                    </div>
+
+                </div>
+
+                <aside class="side-panel">
+
+                    <h2 class="panel-title">Preset Timers</h2>
+
+                    <div class="preset-buttons">
+                        
+                        <button class="preset-btn" data-time="5">5 Minutes</button>
+
+                        <button class="preset-btn" data-time="10">10 Minutes</button>
+
+                        <button class="preset-btn" data-time="15">15 Minutes</button>
+
+                        <button class="preset-btn" data-time="25">25 Minutes</button>
+
+                        <button class="preset-btn" data-time="30">30 Minutes</button>
+                        
+                        <button class="preset-btn" data-time="60">60 Minutes</button>
+
+                    </div>
+
+                </aside>
+
+            </section>
+
+            <section id="stopwatch-view" class="view hidden">
+
+                <div class="display-panel">
+
+                    <div class="time-display stopwatch-display">
+
+                        <span id="stopwatch-minutes">00</span>
+                        <span class="separator">:</span>
+
+                        <span id="stopwatch-seconds">00</span>
+                        <span class="separator">:</span>
+
+                        <span id="stopwatch-milliseconds">00</span>
+
+                    </div>
+
+                    <div class="control-buttons">
+
+                        <button id="stopwatch-start-btn" class="control-btn start-btn">Start</button>
+
+                        <button id="stopwatch-pause-btn" class="control-btn pause-btn">Pause</button>
+                        
+                        <button id="stopwatch-lap-btn" class="control-btn lap-btn">Lap</button>
+
+                        <button id="stopwatch-reset-btn" class="control-btn reset-btn">Reset</button>
+
+                    </div>
+
+                </div>
+
+                <aside class="side-panel">
+
+                    <h2 class="panel-title">
+                        Lap History
+                    </h2>
+
+                    <div id="lap-list" class="lap-list"></div>
+
+                </aside>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

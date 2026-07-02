@@ -1,0 +1,324 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #202124;
+  color: #dcdfe3;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff0f;
+  border-radius: 10px;
+  width: 70%;
+  max-width: 1000px;
+}
+
+.app-logo {
+  font-size: 25px;
+  font-weight: 400;
+  color: #b8babd;
+}
+
+.view-toggle {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.toggle-btn {
+  background-color: #dddddf3e;
+  color: #dcdfe3;
+  border: 1px solid #ffffff1f;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.active {
+  background-color: #8ab4f8;
+  color: #0b0b0b;
+  border: 1px solid #8ab4f8;
+}
+
+.selector {
+  appearance: none;
+  background-color: #202124;
+  color: #fff;
+  padding: 0.8rem 3rem 0.8rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ffffff1f;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-image: url("assets/down-chevron-svgrepo-com.svg");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.2rem;
+}
+
+.selector:focus {
+  outline: none;
+  border-color: #d5d7d9;
+}
+
+.display-card {
+  width: 70%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: #ffffff0f;
+  border: 1px solid #ffffff12;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.view {
+  display: flex;
+  gap: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+.display-panel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}
+
+.side-panel {
+  flex: 1;
+  background: #ffffff08;
+  border: 1px solid #ffffff12;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.panel-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #b8babd;
+  margin-bottom: 20px;
+}
+
+.time-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.timer-inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.timer-input {
+    width: 75px;
+    padding: 10px;
+    background: #303134;
+    color: #dcdfe3;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.2rem;
+    outline: none;
+    transition: border-color .2s ease;
+}
+
+.timer-input:focus {
+    border-color: #8ab4f8;
+}
+
+.timer-input {
+    appearance: textfield;
+}
+
+.disabled-input{
+    background: #3c4043;
+    color: #8ab4f8;
+    border-color: #8ab4f8;
+}
+
+.separator {
+  color: #8ab4f8;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.control-btn {
+  min-width: 110px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #303134;
+  color: #dcdfe3;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-size: 0.95rem;
+}
+
+.control-btn:hover {
+  background: #3c4043;
+}
+
+.start-btn {
+  background: #8ab4f8;
+  color: #202124;
+}
+
+.start-btn:hover {
+  background: #9bc1fa;
+}
+
+.pause-btn:hover {
+  background: #5f6368;
+}
+
+.reset-btn:hover {
+  background: #5f6368;
+}
+
+.lap-btn:hover {
+  background: #5f6368;
+}
+
+.preset-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preset-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ffffff12;
+  border-radius: 8px;
+  background: #303134;
+  color: #dcdfe3;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.preset-btn:hover {
+  background: #3c4043;
+}
+
+.lap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.lap-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  background: #303134;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.lap-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.lap-list::-webkit-scrollbar-thumb {
+  background: #4b4d50;
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+
+  .display-card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .view {
+    flex-direction: column;
+  }
+
+  .display-panel,
+  .side-panel {
+    width: 100%;
+  }
+
+  .time-display {
+    font-size: 3rem;
+  }
+
+  .control-buttons {
+    width: 100%;
+  }
+
+  .control-btn {
+    flex: 1;
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .app-header {
+    width: 90%;
+  }
+
+  .view-toggle {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .toggle-btn {
+    width: 90%;
+  }
+
+  .time-display {
+    font-size: 2.3rem;
+  }
+
+  .control-buttons {
+    flex-direction: column;
+  }
+
+  .control-btn {
+    width: 100%;
+  }
+}
